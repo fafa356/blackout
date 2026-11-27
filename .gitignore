@@ -1,0 +1,54 @@
+# Built application files
+*.apk
+*.aab
+*.ap_
+*.dex
+
+# Files for the ART/Dalvik VM
+*.class
+
+# Generated files
+bin/
+gen/
+out/
+release/
+
+# Gradle files
+.gradle/
+build/
+**/build/
+
+# Local configuration file (sdk path, etc)
+local.properties
+
+# Android Studio / IntelliJ IDEA
+*.iml
+.idea/*
+!.idea/codeStyles
+!.idea/runConfigurations
+.navigation/
+captures/
+*.hprof
+
+# External native build / CMake / NDK
+.externalNativeBuild/
+.cxx/
+
+# Signing & Secrets (ніколи не пушити в Git!)
+*.jks
+*.keystore
+keystore.properties
+google-services.json
+
+# Log Files
+*.log
+
+# macOS system files
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+.Spotlight-V100
+.Trashes
+
+/Users/artur/Projects/blackout/PLAN-address-form-integration.md

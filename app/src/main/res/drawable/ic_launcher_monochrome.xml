@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Themed icon (Android 13+) uses a single color provided by the system -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M58,26 L40,57 L52,57 L46,84 L73,48 L59,48 L67,26 Z" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M76,33a4.5,4.5 0 1,0 0,9a4.5,4.5 0 1,0 0,-9z" />
+</vector>

@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <application>
+        <receiver
+            android:name=".worker.TestNotificationReceiver"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="ua.outage.volyn.TEST_ALERT" />
+                <action android:name="ua.outage.volyn.TEST_CHANGE" />
+                <action android:name="ua.outage.volyn.TEST_FORM" />
+            </intent-filter>
+        </receiver>
+    </application>
+
+</manifest>
